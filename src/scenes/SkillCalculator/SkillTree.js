@@ -55,6 +55,8 @@ const skillOffsetBumps = {
     'sleep-spores': -1,
     // chaos
     'disperse': 6,
+    // bard
+    'plot-armor-1': 6,
 }
 
 // this will increase the length of the connecting line to span two tiers

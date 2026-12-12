@@ -57,6 +57,11 @@ export const skillTrees = [
         title: 'Chaos',
         wikiUrl: 'https://stolen-realm.fandom.com/wiki/Chaos_Skill_Tree',
     },
+    {
+        id: 'bard',
+        title: 'Bard',
+        wikiUrl: 'https://stolen-realm.fandom.com/wiki/Bard_Skill_Tree',
+    },
 ]
 
 export const orderedSkillTrees = [
@@ -71,6 +76,7 @@ export const orderedSkillTrees = [
     'monk',
     'nature',
     'chaos',
+    'bard',
 ]
 
 export const attributeGUIDMap = {

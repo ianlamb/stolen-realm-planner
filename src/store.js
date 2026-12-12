@@ -45,6 +45,7 @@ const initialState = {
         monk: getSkills('monk'),
         nature: getSkills('nature'),
         chaos: getSkills('chaos'),
+        bard: getSkills('bard'),
     },
 }
 
