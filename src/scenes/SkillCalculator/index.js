@@ -227,7 +227,15 @@ export const SkillTreeNavItem = ({ skillTree, pointsSpent }) => {
         <NavItem key={skillTree.id}>
             <NavLink to={{ pathname: skillTree.id, search }}>
                 <SkillTreeIcon isActive={isActive}>
-                    <SkillTreeIconImg src={iconUrl} alt={skillTree.title} />
+                    <SkillTreeIconImg
+                        src={iconUrl}
+                        alt={skillTree.title}
+                        onError={(e) => {
+                            if (!e.target.src.endsWith('skill-placeholder.png')) {
+                                e.target.src = 'skill-placeholder.png'
+                            }
+                        }}
+                    />
                     {pointsSpent > 0 && (
                         <SkillTreeIconAnnotation>
                             {pointsSpent}
